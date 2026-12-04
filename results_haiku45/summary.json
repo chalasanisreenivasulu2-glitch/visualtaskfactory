@@ -1,0 +1,142 @@
+{
+  "dataset_seed": 2026,
+  "models": {
+    "anthropic:claude-haiku-4-5": {
+      "api_errors": 0,
+      "by_category": {
+        "bar_chart": {
+          "accuracy": 0.667,
+          "correct": 20,
+          "total": 30
+        },
+        "line_chart": {
+          "accuracy": 0.933,
+          "correct": 28,
+          "total": 30
+        },
+        "pie_chart": {
+          "accuracy": 0.933,
+          "correct": 28,
+          "total": 30
+        },
+        "presence": {
+          "accuracy": 0.967,
+          "correct": 29,
+          "total": 30
+        },
+        "shape_count": {
+          "accuracy": 0.433,
+          "correct": 13,
+          "total": 30
+        },
+        "spatial": {
+          "accuracy": 0.867,
+          "correct": 26,
+          "total": 30
+        }
+      },
+      "by_category_subtype": {
+        "bar_chart/tallest": {
+          "accuracy": 1.0,
+          "correct": 15,
+          "total": 15
+        },
+        "bar_chart/value_of": {
+          "accuracy": 0.333,
+          "correct": 5,
+          "total": 15
+        },
+        "line_chart/peak": {
+          "accuracy": 1.0,
+          "correct": 11,
+          "total": 11
+        },
+        "line_chart/trough": {
+          "accuracy": 0.895,
+          "correct": 17,
+          "total": 19
+        },
+        "pie_chart/largest_slice": {
+          "accuracy": 0.933,
+          "correct": 28,
+          "total": 30
+        },
+        "presence/yes_no": {
+          "accuracy": 0.967,
+          "correct": 29,
+          "total": 30
+        },
+        "shape_count/count_blue": {
+          "accuracy": 1.0,
+          "correct": 2,
+          "total": 2
+        },
+        "shape_count/count_brown": {
+          "accuracy": 0.0,
+          "correct": 0,
+          "total": 3
+        },
+        "shape_count/count_gray": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4
+        },
+        "shape_count/count_green": {
+          "accuracy": 0.5,
+          "correct": 2,
+          "total": 4
+        },
+        "shape_count/count_orange": {
+          "accuracy": 0.375,
+          "correct": 3,
+          "total": 8
+        },
+        "shape_count/count_purple": {
+          "accuracy": 1.0,
+          "correct": 2,
+          "total": 2
+        },
+        "shape_count/count_red": {
+          "accuracy": 0.2,
+          "correct": 1,
+          "total": 5
+        },
+        "shape_count/count_teal": {
+          "accuracy": 0.5,
+          "correct": 1,
+          "total": 2
+        },
+        "spatial/left_of": {
+          "accuracy": 0.867,
+          "correct": 26,
+          "total": 30
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 0.817,
+          "correct": 49,
+          "total": 60
+        },
+        "hard": {
+          "accuracy": 0.817,
+          "correct": 49,
+          "total": 60
+        },
+        "medium": {
+          "accuracy": 0.767,
+          "correct": 46,
+          "total": 60
+        }
+      },
+      "overall": {
+        "all": {
+          "accuracy": 0.8,
+          "correct": 144,
+          "total": 180
+        }
+      }
+    }
+  },
+  "num_tasks": 180
+}

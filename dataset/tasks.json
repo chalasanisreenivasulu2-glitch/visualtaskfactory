@@ -1,0 +1,4557 @@
+{
+  "generator_version": "0.1.0",
+  "num_tasks": 180,
+  "seed": 2026,
+  "tasks": [
+    {
+      "answer": "Item B",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00000",
+      "image": "images/bar_00000.png",
+      "params": {
+        "colors": [
+          "orange",
+          "red",
+          "purple"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          53,
+          77,
+          19
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "76",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00001",
+      "image": "images/bar_00001.png",
+      "params": {
+        "colors": [
+          "teal",
+          "gray",
+          "brown"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          76,
+          22,
+          33
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "25",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00002",
+      "image": "images/bar_00002.png",
+      "params": {
+        "colors": [
+          "gray",
+          "gray",
+          "teal"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          25,
+          67,
+          41
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item A",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00003",
+      "image": "images/bar_00003.png",
+      "params": {
+        "colors": [
+          "purple",
+          "blue",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          56,
+          22,
+          17
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "54",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00004",
+      "image": "images/bar_00004.png",
+      "params": {
+        "colors": [
+          "green",
+          "teal",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          43,
+          54,
+          85
+        ]
+      },
+      "question": "What is the value of 'Item B'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item A",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00005",
+      "image": "images/bar_00005.png",
+      "params": {
+        "colors": [
+          "blue",
+          "green",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          99,
+          67,
+          26
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "Item C",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00006",
+      "image": "images/bar_00006.png",
+      "params": {
+        "colors": [
+          "purple",
+          "blue",
+          "teal"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          75,
+          36,
+          92
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "97",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00007",
+      "image": "images/bar_00007.png",
+      "params": {
+        "colors": [
+          "brown",
+          "brown",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          97,
+          19,
+          82
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "66",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00008",
+      "image": "images/bar_00008.png",
+      "params": {
+        "colors": [
+          "green",
+          "orange",
+          "green"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          23,
+          66,
+          13
+        ]
+      },
+      "question": "What is the value of 'Item B'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "28",
+      "category": "bar_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00009",
+      "image": "images/bar_00009.png",
+      "params": {
+        "colors": [
+          "orange",
+          "gray",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C"
+        ],
+        "values": [
+          55,
+          70,
+          28
+        ]
+      },
+      "question": "What is the value of 'Item C'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item B",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00010",
+      "image": "images/bar_00010.png",
+      "params": {
+        "colors": [
+          "orange",
+          "teal",
+          "brown",
+          "orange",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          49,
+          98,
+          79,
+          33,
+          25
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "42",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00011",
+      "image": "images/bar_00011.png",
+      "params": {
+        "colors": [
+          "purple",
+          "purple",
+          "teal",
+          "gray",
+          "gray"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          42,
+          72,
+          98,
+          69,
+          19
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item A",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00012",
+      "image": "images/bar_00012.png",
+      "params": {
+        "colors": [
+          "red",
+          "brown",
+          "purple",
+          "brown",
+          "blue"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          91,
+          29,
+          22,
+          39,
+          37
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "Item B",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00013",
+      "image": "images/bar_00013.png",
+      "params": {
+        "colors": [
+          "purple",
+          "orange",
+          "brown",
+          "orange",
+          "teal"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          76,
+          94,
+          58,
+          35,
+          51
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "Item A",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00014",
+      "image": "images/bar_00014.png",
+      "params": {
+        "colors": [
+          "orange",
+          "red",
+          "orange",
+          "purple",
+          "gray"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          98,
+          42,
+          62,
+          28,
+          75
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "30",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00015",
+      "image": "images/bar_00015.png",
+      "params": {
+        "colors": [
+          "green",
+          "red",
+          "green",
+          "gray",
+          "green"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          46,
+          30,
+          92,
+          50,
+          71
+        ]
+      },
+      "question": "What is the value of 'Item B'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item D",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00016",
+      "image": "images/bar_00016.png",
+      "params": {
+        "colors": [
+          "blue",
+          "green",
+          "green",
+          "red",
+          "purple"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          24,
+          61,
+          72,
+          97,
+          31
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "46",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00017",
+      "image": "images/bar_00017.png",
+      "params": {
+        "colors": [
+          "green",
+          "red",
+          "teal",
+          "gray",
+          "green"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          88,
+          66,
+          17,
+          34,
+          46
+        ]
+      },
+      "question": "What is the value of 'Item E'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "61",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00018",
+      "image": "images/bar_00018.png",
+      "params": {
+        "colors": [
+          "green",
+          "gray",
+          "red",
+          "orange",
+          "blue"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          61,
+          50,
+          22,
+          16,
+          49
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "73",
+      "category": "bar_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00019",
+      "image": "images/bar_00019.png",
+      "params": {
+        "colors": [
+          "gray",
+          "red",
+          "red",
+          "brown",
+          "orange"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E"
+        ],
+        "values": [
+          73,
+          27,
+          58,
+          55,
+          89
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item F",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00020",
+      "image": "images/bar_00020.png",
+      "params": {
+        "colors": [
+          "teal",
+          "brown",
+          "purple",
+          "orange",
+          "gray",
+          "brown",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          36,
+          21,
+          60,
+          64,
+          61,
+          79,
+          54
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "50",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00021",
+      "image": "images/bar_00021.png",
+      "params": {
+        "colors": [
+          "green",
+          "green",
+          "brown",
+          "brown",
+          "purple",
+          "brown",
+          "gray"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          98,
+          74,
+          17,
+          50,
+          27,
+          24,
+          53
+        ]
+      },
+      "question": "What is the value of 'Item D'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item F",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00022",
+      "image": "images/bar_00022.png",
+      "params": {
+        "colors": [
+          "orange",
+          "brown",
+          "purple",
+          "blue",
+          "orange",
+          "blue",
+          "teal"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          75,
+          61,
+          18,
+          13,
+          49,
+          97,
+          39
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "Item G",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00023",
+      "image": "images/bar_00023.png",
+      "params": {
+        "colors": [
+          "purple",
+          "brown",
+          "brown",
+          "green",
+          "teal",
+          "brown",
+          "green"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          14,
+          23,
+          28,
+          24,
+          36,
+          26,
+          88
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "51",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00024",
+      "image": "images/bar_00024.png",
+      "params": {
+        "colors": [
+          "orange",
+          "teal",
+          "purple",
+          "gray",
+          "red",
+          "brown",
+          "brown"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          31,
+          66,
+          58,
+          74,
+          10,
+          91,
+          51
+        ]
+      },
+      "question": "What is the value of 'Item G'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "19",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00025",
+      "image": "images/bar_00025.png",
+      "params": {
+        "colors": [
+          "red",
+          "orange",
+          "green",
+          "gray",
+          "brown",
+          "brown",
+          "teal"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          32,
+          76,
+          40,
+          19,
+          99,
+          78,
+          74
+        ]
+      },
+      "question": "What is the value of 'Item D'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "51",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00026",
+      "image": "images/bar_00026.png",
+      "params": {
+        "colors": [
+          "purple",
+          "gray",
+          "green",
+          "teal",
+          "gray",
+          "gray",
+          "red"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          51,
+          78,
+          25,
+          72,
+          96,
+          43,
+          44
+        ]
+      },
+      "question": "What is the value of 'Item A'? Answer with an integer.",
+      "subtype": "value_of"
+    },
+    {
+      "answer": "Item E",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00027",
+      "image": "images/bar_00027.png",
+      "params": {
+        "colors": [
+          "green",
+          "brown",
+          "red",
+          "red",
+          "gray",
+          "purple",
+          "teal"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          10,
+          69,
+          76,
+          25,
+          90,
+          23,
+          62
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "Item E",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00028",
+      "image": "images/bar_00028.png",
+      "params": {
+        "colors": [
+          "brown",
+          "teal",
+          "brown",
+          "blue",
+          "orange",
+          "orange",
+          "blue"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          45,
+          30,
+          61,
+          65,
+          78,
+          50,
+          62
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "Item C",
+      "category": "bar_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "bar_00029",
+      "image": "images/bar_00029.png",
+      "params": {
+        "colors": [
+          "brown",
+          "teal",
+          "red",
+          "blue",
+          "green",
+          "orange",
+          "brown"
+        ],
+        "labels": [
+          "Item A",
+          "Item B",
+          "Item C",
+          "Item D",
+          "Item E",
+          "Item F",
+          "Item G"
+        ],
+        "values": [
+          47,
+          36,
+          92,
+          51,
+          34,
+          16,
+          46
+        ]
+      },
+      "question": "Which bar is the tallest? Answer with the label on the x-axis.",
+      "subtype": "tallest"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00030",
+      "image": "images/shapes_00030.png",
+      "params": {
+        "distractor_color": "green",
+        "distractor_count": 1,
+        "target_color": "purple",
+        "target_count": 4
+      },
+      "question": "How many purple shapes are in the image? Answer with an integer.",
+      "subtype": "count_purple"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00031",
+      "image": "images/shapes_00031.png",
+      "params": {
+        "distractor_color": "blue",
+        "distractor_count": 2,
+        "target_color": "brown",
+        "target_count": 4
+      },
+      "question": "How many brown shapes are in the image? Answer with an integer.",
+      "subtype": "count_brown"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00032",
+      "image": "images/shapes_00032.png",
+      "params": {
+        "distractor_color": "orange",
+        "distractor_count": 2,
+        "target_color": "gray",
+        "target_count": 4
+      },
+      "question": "How many gray shapes are in the image? Answer with an integer.",
+      "subtype": "count_gray"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00033",
+      "image": "images/shapes_00033.png",
+      "params": {
+        "distractor_color": "teal",
+        "distractor_count": 1,
+        "target_color": "blue",
+        "target_count": 4
+      },
+      "question": "How many blue shapes are in the image? Answer with an integer.",
+      "subtype": "count_blue"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00034",
+      "image": "images/shapes_00034.png",
+      "params": {
+        "distractor_color": "purple",
+        "distractor_count": 2,
+        "target_color": "brown",
+        "target_count": 4
+      },
+      "question": "How many brown shapes are in the image? Answer with an integer.",
+      "subtype": "count_brown"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00035",
+      "image": "images/shapes_00035.png",
+      "params": {
+        "distractor_color": "blue",
+        "distractor_count": 1,
+        "target_color": "purple",
+        "target_count": 4
+      },
+      "question": "How many purple shapes are in the image? Answer with an integer.",
+      "subtype": "count_purple"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00036",
+      "image": "images/shapes_00036.png",
+      "params": {
+        "distractor_color": "brown",
+        "distractor_count": 1,
+        "target_color": "teal",
+        "target_count": 4
+      },
+      "question": "How many teal shapes are in the image? Answer with an integer.",
+      "subtype": "count_teal"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00037",
+      "image": "images/shapes_00037.png",
+      "params": {
+        "distractor_color": "gray",
+        "distractor_count": 2,
+        "target_color": "red",
+        "target_count": 4
+      },
+      "question": "How many red shapes are in the image? Answer with an integer.",
+      "subtype": "count_red"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00038",
+      "image": "images/shapes_00038.png",
+      "params": {
+        "distractor_color": "brown",
+        "distractor_count": 1,
+        "target_color": "orange",
+        "target_count": 4
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "4",
+      "category": "shape_count",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00039",
+      "image": "images/shapes_00039.png",
+      "params": {
+        "distractor_color": "gray",
+        "distractor_count": 2,
+        "target_color": "blue",
+        "target_count": 4
+      },
+      "question": "How many blue shapes are in the image? Answer with an integer.",
+      "subtype": "count_blue"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00040",
+      "image": "images/shapes_00040.png",
+      "params": {
+        "distractor_color": "blue",
+        "distractor_count": 1,
+        "target_color": "green",
+        "target_count": 9
+      },
+      "question": "How many green shapes are in the image? Answer with an integer.",
+      "subtype": "count_green"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00041",
+      "image": "images/shapes_00041.png",
+      "params": {
+        "distractor_color": "brown",
+        "distractor_count": 3,
+        "target_color": "green",
+        "target_count": 9
+      },
+      "question": "How many green shapes are in the image? Answer with an integer.",
+      "subtype": "count_green"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00042",
+      "image": "images/shapes_00042.png",
+      "params": {
+        "distractor_color": "purple",
+        "distractor_count": 1,
+        "target_color": "red",
+        "target_count": 9
+      },
+      "question": "How many red shapes are in the image? Answer with an integer.",
+      "subtype": "count_red"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00043",
+      "image": "images/shapes_00043.png",
+      "params": {
+        "distractor_color": "orange",
+        "distractor_count": 1,
+        "target_color": "gray",
+        "target_count": 9
+      },
+      "question": "How many gray shapes are in the image? Answer with an integer.",
+      "subtype": "count_gray"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00044",
+      "image": "images/shapes_00044.png",
+      "params": {
+        "distractor_color": "teal",
+        "distractor_count": 3,
+        "target_color": "red",
+        "target_count": 9
+      },
+      "question": "How many red shapes are in the image? Answer with an integer.",
+      "subtype": "count_red"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00045",
+      "image": "images/shapes_00045.png",
+      "params": {
+        "distractor_color": "blue",
+        "distractor_count": 1,
+        "target_color": "orange",
+        "target_count": 9
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00046",
+      "image": "images/shapes_00046.png",
+      "params": {
+        "distractor_color": "purple",
+        "distractor_count": 1,
+        "target_color": "gray",
+        "target_count": 9
+      },
+      "question": "How many gray shapes are in the image? Answer with an integer.",
+      "subtype": "count_gray"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00047",
+      "image": "images/shapes_00047.png",
+      "params": {
+        "distractor_color": "teal",
+        "distractor_count": 2,
+        "target_color": "red",
+        "target_count": 9
+      },
+      "question": "How many red shapes are in the image? Answer with an integer.",
+      "subtype": "count_red"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00048",
+      "image": "images/shapes_00048.png",
+      "params": {
+        "distractor_color": "gray",
+        "distractor_count": 3,
+        "target_color": "teal",
+        "target_count": 9
+      },
+      "question": "How many teal shapes are in the image? Answer with an integer.",
+      "subtype": "count_teal"
+    },
+    {
+      "answer": "9",
+      "category": "shape_count",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00049",
+      "image": "images/shapes_00049.png",
+      "params": {
+        "distractor_color": "red",
+        "distractor_count": 4,
+        "target_color": "orange",
+        "target_count": 9
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00050",
+      "image": "images/shapes_00050.png",
+      "params": {
+        "distractor_color": "blue",
+        "distractor_count": 8,
+        "target_color": "green",
+        "target_count": 16
+      },
+      "question": "How many green shapes are in the image? Answer with an integer.",
+      "subtype": "count_green"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00051",
+      "image": "images/shapes_00051.png",
+      "params": {
+        "distractor_color": "orange",
+        "distractor_count": 2,
+        "target_color": "red",
+        "target_count": 16
+      },
+      "question": "How many red shapes are in the image? Answer with an integer.",
+      "subtype": "count_red"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00052",
+      "image": "images/shapes_00052.png",
+      "params": {
+        "distractor_color": "brown",
+        "distractor_count": 8,
+        "target_color": "orange",
+        "target_count": 16
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00053",
+      "image": "images/shapes_00053.png",
+      "params": {
+        "distractor_color": "brown",
+        "distractor_count": 3,
+        "target_color": "green",
+        "target_count": 16
+      },
+      "question": "How many green shapes are in the image? Answer with an integer.",
+      "subtype": "count_green"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00054",
+      "image": "images/shapes_00054.png",
+      "params": {
+        "distractor_color": "blue",
+        "distractor_count": 2,
+        "target_color": "orange",
+        "target_count": 16
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00055",
+      "image": "images/shapes_00055.png",
+      "params": {
+        "distractor_color": "teal",
+        "distractor_count": 3,
+        "target_color": "gray",
+        "target_count": 16
+      },
+      "question": "How many gray shapes are in the image? Answer with an integer.",
+      "subtype": "count_gray"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00056",
+      "image": "images/shapes_00056.png",
+      "params": {
+        "distractor_color": "purple",
+        "distractor_count": 1,
+        "target_color": "orange",
+        "target_count": 16
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00057",
+      "image": "images/shapes_00057.png",
+      "params": {
+        "distractor_color": "purple",
+        "distractor_count": 7,
+        "target_color": "brown",
+        "target_count": 16
+      },
+      "question": "How many brown shapes are in the image? Answer with an integer.",
+      "subtype": "count_brown"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00058",
+      "image": "images/shapes_00058.png",
+      "params": {
+        "distractor_color": "green",
+        "distractor_count": 4,
+        "target_color": "orange",
+        "target_count": 16
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "16",
+      "category": "shape_count",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "shapes_00059",
+      "image": "images/shapes_00059.png",
+      "params": {
+        "distractor_color": "teal",
+        "distractor_count": 1,
+        "target_color": "orange",
+        "target_count": 16
+      },
+      "question": "How many orange shapes are in the image? Answer with an integer.",
+      "subtype": "count_orange"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00060",
+      "image": "images/line_00060.png",
+      "params": {
+        "color": "green",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          55,
+          45,
+          26,
+          78
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00061",
+      "image": "images/line_00061.png",
+      "params": {
+        "color": "green",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          102,
+          195,
+          34,
+          128
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00062",
+      "image": "images/line_00062.png",
+      "params": {
+        "color": "purple",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          103,
+          32,
+          184,
+          83
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Mar",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00063",
+      "image": "images/line_00063.png",
+      "params": {
+        "color": "green",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          138,
+          134,
+          65,
+          192
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00064",
+      "image": "images/line_00064.png",
+      "params": {
+        "color": "gray",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          123,
+          199,
+          78,
+          168
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00065",
+      "image": "images/line_00065.png",
+      "params": {
+        "color": "purple",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          22,
+          48,
+          88,
+          114
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00066",
+      "image": "images/line_00066.png",
+      "params": {
+        "color": "brown",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          86,
+          90,
+          58,
+          131
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Mar",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00067",
+      "image": "images/line_00067.png",
+      "params": {
+        "color": "teal",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          76,
+          94,
+          124,
+          64
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Mar",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00068",
+      "image": "images/line_00068.png",
+      "params": {
+        "color": "red",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          182,
+          130,
+          38,
+          125
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Mar",
+      "category": "line_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00069",
+      "image": "images/line_00069.png",
+      "params": {
+        "color": "gray",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr"
+        ],
+        "values": [
+          118,
+          192,
+          95,
+          156
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00070",
+      "image": "images/line_00070.png",
+      "params": {
+        "color": "red",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          66,
+          117,
+          163,
+          39,
+          160,
+          193
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00071",
+      "image": "images/line_00071.png",
+      "params": {
+        "color": "brown",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          140,
+          167,
+          75,
+          53,
+          32,
+          67
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Jun",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00072",
+      "image": "images/line_00072.png",
+      "params": {
+        "color": "blue",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          114,
+          52,
+          85,
+          139,
+          169,
+          28
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00073",
+      "image": "images/line_00073.png",
+      "params": {
+        "color": "orange",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          75,
+          105,
+          83,
+          23,
+          143,
+          82
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Jan",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00074",
+      "image": "images/line_00074.png",
+      "params": {
+        "color": "teal",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          57,
+          81,
+          123,
+          111,
+          98,
+          153
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00075",
+      "image": "images/line_00075.png",
+      "params": {
+        "color": "green",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          99,
+          181,
+          115,
+          107,
+          70,
+          48
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00076",
+      "image": "images/line_00076.png",
+      "params": {
+        "color": "blue",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          156,
+          198,
+          127,
+          101,
+          52,
+          72
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "May",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00077",
+      "image": "images/line_00077.png",
+      "params": {
+        "color": "purple",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          102,
+          128,
+          158,
+          80,
+          36,
+          82
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00078",
+      "image": "images/line_00078.png",
+      "params": {
+        "color": "blue",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          159,
+          28,
+          135,
+          34,
+          192,
+          51
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Jun",
+      "category": "line_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00079",
+      "image": "images/line_00079.png",
+      "params": {
+        "color": "gray",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun"
+        ],
+        "values": [
+          147,
+          176,
+          90,
+          124,
+          86,
+          21
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00080",
+      "image": "images/line_00080.png",
+      "params": {
+        "color": "gray",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          109,
+          101,
+          132,
+          21,
+          48,
+          193,
+          85,
+          129,
+          71,
+          93,
+          75,
+          156
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Oct",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00081",
+      "image": "images/line_00081.png",
+      "params": {
+        "color": "orange",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          161,
+          157,
+          111,
+          77,
+          199,
+          87,
+          119,
+          84,
+          152,
+          23,
+          102,
+          38
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Feb",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00082",
+      "image": "images/line_00082.png",
+      "params": {
+        "color": "gray",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          58,
+          47,
+          187,
+          92,
+          102,
+          139,
+          131,
+          130,
+          105,
+          132,
+          70,
+          101
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "May",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00083",
+      "image": "images/line_00083.png",
+      "params": {
+        "color": "teal",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          143,
+          92,
+          46,
+          61,
+          177,
+          116,
+          81,
+          68,
+          24,
+          112,
+          20,
+          99
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "Nov",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00084",
+      "image": "images/line_00084.png",
+      "params": {
+        "color": "red",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          148,
+          160,
+          158,
+          199,
+          119,
+          128,
+          136,
+          65,
+          140,
+          156,
+          24,
+          48
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Apr",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00085",
+      "image": "images/line_00085.png",
+      "params": {
+        "color": "orange",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          124,
+          161,
+          61,
+          40,
+          101,
+          113,
+          190,
+          126,
+          94,
+          131,
+          77,
+          56
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Nov",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00086",
+      "image": "images/line_00086.png",
+      "params": {
+        "color": "gray",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          90,
+          187,
+          84,
+          91,
+          87,
+          100,
+          158,
+          155,
+          89,
+          120,
+          38,
+          101
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Sep",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00087",
+      "image": "images/line_00087.png",
+      "params": {
+        "color": "brown",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          131,
+          198,
+          120,
+          121,
+          41,
+          51,
+          104,
+          98,
+          23,
+          60,
+          136,
+          124
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Mar",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00088",
+      "image": "images/line_00088.png",
+      "params": {
+        "color": "red",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          140,
+          44,
+          33,
+          50,
+          76,
+          84,
+          105,
+          77,
+          70,
+          183,
+          136,
+          45
+        ]
+      },
+      "question": "Which month has the lowest value on the line? Answer with the month label.",
+      "subtype": "trough"
+    },
+    {
+      "answer": "Dec",
+      "category": "line_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "line_00089",
+      "image": "images/line_00089.png",
+      "params": {
+        "color": "red",
+        "labels": [
+          "Jan",
+          "Feb",
+          "Mar",
+          "Apr",
+          "May",
+          "Jun",
+          "Jul",
+          "Aug",
+          "Sep",
+          "Oct",
+          "Nov",
+          "Dec"
+        ],
+        "values": [
+          39,
+          112,
+          27,
+          152,
+          136,
+          61,
+          134,
+          129,
+          100,
+          36,
+          84,
+          184
+        ]
+      },
+      "question": "Which month has the highest value on the line? Answer with the month label.",
+      "subtype": "peak"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00090",
+      "image": "images/presence_00090.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": false,
+        "n_shapes": 5
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00091",
+      "image": "images/presence_00091.png",
+      "params": {
+        "ask_color": "green",
+        "include_target": false,
+        "n_shapes": 5
+      },
+      "question": "Is there a green shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00092",
+      "image": "images/presence_00092.png",
+      "params": {
+        "ask_color": "teal",
+        "include_target": true,
+        "n_shapes": 5
+      },
+      "question": "Is there a teal shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00093",
+      "image": "images/presence_00093.png",
+      "params": {
+        "ask_color": "green",
+        "include_target": true,
+        "n_shapes": 5
+      },
+      "question": "Is there a green shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00094",
+      "image": "images/presence_00094.png",
+      "params": {
+        "ask_color": "green",
+        "include_target": true,
+        "n_shapes": 5
+      },
+      "question": "Is there a green shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00095",
+      "image": "images/presence_00095.png",
+      "params": {
+        "ask_color": "red",
+        "include_target": false,
+        "n_shapes": 5
+      },
+      "question": "Is there a red shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00096",
+      "image": "images/presence_00096.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": false,
+        "n_shapes": 5
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00097",
+      "image": "images/presence_00097.png",
+      "params": {
+        "ask_color": "green",
+        "include_target": false,
+        "n_shapes": 5
+      },
+      "question": "Is there a green shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00098",
+      "image": "images/presence_00098.png",
+      "params": {
+        "ask_color": "blue",
+        "include_target": false,
+        "n_shapes": 5
+      },
+      "question": "Is there a blue shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00099",
+      "image": "images/presence_00099.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": true,
+        "n_shapes": 5
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00100",
+      "image": "images/presence_00100.png",
+      "params": {
+        "ask_color": "teal",
+        "include_target": false,
+        "n_shapes": 10
+      },
+      "question": "Is there a teal shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00101",
+      "image": "images/presence_00101.png",
+      "params": {
+        "ask_color": "brown",
+        "include_target": false,
+        "n_shapes": 10
+      },
+      "question": "Is there a brown shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00102",
+      "image": "images/presence_00102.png",
+      "params": {
+        "ask_color": "teal",
+        "include_target": true,
+        "n_shapes": 10
+      },
+      "question": "Is there a teal shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00103",
+      "image": "images/presence_00103.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": true,
+        "n_shapes": 10
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00104",
+      "image": "images/presence_00104.png",
+      "params": {
+        "ask_color": "gray",
+        "include_target": false,
+        "n_shapes": 10
+      },
+      "question": "Is there a gray shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00105",
+      "image": "images/presence_00105.png",
+      "params": {
+        "ask_color": "blue",
+        "include_target": true,
+        "n_shapes": 10
+      },
+      "question": "Is there a blue shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00106",
+      "image": "images/presence_00106.png",
+      "params": {
+        "ask_color": "orange",
+        "include_target": true,
+        "n_shapes": 10
+      },
+      "question": "Is there a orange shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00107",
+      "image": "images/presence_00107.png",
+      "params": {
+        "ask_color": "gray",
+        "include_target": false,
+        "n_shapes": 10
+      },
+      "question": "Is there a gray shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00108",
+      "image": "images/presence_00108.png",
+      "params": {
+        "ask_color": "gray",
+        "include_target": false,
+        "n_shapes": 10
+      },
+      "question": "Is there a gray shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00109",
+      "image": "images/presence_00109.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": true,
+        "n_shapes": 10
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00110",
+      "image": "images/presence_00110.png",
+      "params": {
+        "ask_color": "brown",
+        "include_target": true,
+        "n_shapes": 18
+      },
+      "question": "Is there a brown shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00111",
+      "image": "images/presence_00111.png",
+      "params": {
+        "ask_color": "gray",
+        "include_target": true,
+        "n_shapes": 18
+      },
+      "question": "Is there a gray shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00112",
+      "image": "images/presence_00112.png",
+      "params": {
+        "ask_color": "orange",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a orange shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00113",
+      "image": "images/presence_00113.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00114",
+      "image": "images/presence_00114.png",
+      "params": {
+        "ask_color": "gray",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a gray shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00115",
+      "image": "images/presence_00115.png",
+      "params": {
+        "ask_color": "green",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a green shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00116",
+      "image": "images/presence_00116.png",
+      "params": {
+        "ask_color": "orange",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a orange shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00117",
+      "image": "images/presence_00117.png",
+      "params": {
+        "ask_color": "teal",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a teal shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "no",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00118",
+      "image": "images/presence_00118.png",
+      "params": {
+        "ask_color": "green",
+        "include_target": false,
+        "n_shapes": 18
+      },
+      "question": "Is there a green shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "yes",
+      "category": "presence",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "presence_00119",
+      "image": "images/presence_00119.png",
+      "params": {
+        "ask_color": "purple",
+        "include_target": true,
+        "n_shapes": 18
+      },
+      "question": "Is there a purple shape in the image? Answer yes or no.",
+      "subtype": "yes_no"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00120",
+      "image": "images/pie_00120.png",
+      "params": {
+        "colors": [
+          "gray",
+          "orange",
+          "red"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          58,
+          40,
+          12
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00121",
+      "image": "images/pie_00121.png",
+      "params": {
+        "colors": [
+          "blue",
+          "purple",
+          "orange"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          30,
+          59,
+          47
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment C",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00122",
+      "image": "images/pie_00122.png",
+      "params": {
+        "colors": [
+          "brown",
+          "red",
+          "teal"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          24,
+          7,
+          30
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment C",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00123",
+      "image": "images/pie_00123.png",
+      "params": {
+        "colors": [
+          "gray",
+          "brown",
+          "orange"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          5,
+          11,
+          27
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00124",
+      "image": "images/pie_00124.png",
+      "params": {
+        "colors": [
+          "purple",
+          "brown",
+          "red"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          49,
+          59,
+          29
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00125",
+      "image": "images/pie_00125.png",
+      "params": {
+        "colors": [
+          "orange",
+          "brown",
+          "teal"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          41,
+          20,
+          34
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment C",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00126",
+      "image": "images/pie_00126.png",
+      "params": {
+        "colors": [
+          "brown",
+          "red",
+          "teal"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          34,
+          40,
+          52
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00127",
+      "image": "images/pie_00127.png",
+      "params": {
+        "colors": [
+          "orange",
+          "purple",
+          "red"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          39,
+          16,
+          28
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00128",
+      "image": "images/pie_00128.png",
+      "params": {
+        "colors": [
+          "red",
+          "gray",
+          "blue"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          32,
+          26,
+          13
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00129",
+      "image": "images/pie_00129.png",
+      "params": {
+        "colors": [
+          "red",
+          "brown",
+          "orange"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C"
+        ],
+        "values": [
+          52,
+          12,
+          36
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment D",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00130",
+      "image": "images/pie_00130.png",
+      "params": {
+        "colors": [
+          "green",
+          "blue",
+          "teal",
+          "gray",
+          "purple"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          19,
+          5,
+          10,
+          36,
+          11
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00131",
+      "image": "images/pie_00131.png",
+      "params": {
+        "colors": [
+          "purple",
+          "brown",
+          "gray",
+          "red",
+          "blue"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          41,
+          54,
+          34,
+          24,
+          37
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment C",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00132",
+      "image": "images/pie_00132.png",
+      "params": {
+        "colors": [
+          "orange",
+          "purple",
+          "gray",
+          "blue",
+          "brown"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          32,
+          27,
+          57,
+          47,
+          21
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00133",
+      "image": "images/pie_00133.png",
+      "params": {
+        "colors": [
+          "brown",
+          "purple",
+          "green",
+          "gray",
+          "blue"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          58,
+          13,
+          25,
+          23,
+          43
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00134",
+      "image": "images/pie_00134.png",
+      "params": {
+        "colors": [
+          "brown",
+          "teal",
+          "orange",
+          "green",
+          "gray"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          36,
+          58,
+          5,
+          14,
+          25
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00135",
+      "image": "images/pie_00135.png",
+      "params": {
+        "colors": [
+          "orange",
+          "brown",
+          "gray",
+          "green",
+          "red"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          59,
+          11,
+          49,
+          44,
+          5
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00136",
+      "image": "images/pie_00136.png",
+      "params": {
+        "colors": [
+          "blue",
+          "gray",
+          "green",
+          "teal",
+          "brown"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          52,
+          36,
+          38,
+          8,
+          15
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment C",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00137",
+      "image": "images/pie_00137.png",
+      "params": {
+        "colors": [
+          "blue",
+          "gray",
+          "teal",
+          "green",
+          "purple"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          32,
+          42,
+          54,
+          39,
+          21
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment E",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00138",
+      "image": "images/pie_00138.png",
+      "params": {
+        "colors": [
+          "gray",
+          "orange",
+          "teal",
+          "red",
+          "green"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          17,
+          27,
+          21,
+          9,
+          59
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment D",
+      "category": "pie_chart",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00139",
+      "image": "images/pie_00139.png",
+      "params": {
+        "colors": [
+          "brown",
+          "blue",
+          "gray",
+          "red",
+          "teal"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E"
+        ],
+        "values": [
+          7,
+          41,
+          9,
+          53,
+          26
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00140",
+      "image": "images/pie_00140.png",
+      "params": {
+        "colors": [
+          "orange",
+          "teal",
+          "green",
+          "brown",
+          "blue",
+          "purple",
+          "red"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          58,
+          6,
+          22,
+          19,
+          33,
+          26,
+          48
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment G",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00141",
+      "image": "images/pie_00141.png",
+      "params": {
+        "colors": [
+          "brown",
+          "red",
+          "blue",
+          "teal",
+          "gray",
+          "green",
+          "purple"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          30,
+          8,
+          23,
+          29,
+          22,
+          6,
+          44
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00142",
+      "image": "images/pie_00142.png",
+      "params": {
+        "colors": [
+          "green",
+          "teal",
+          "red",
+          "orange",
+          "purple",
+          "blue",
+          "gray"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          11,
+          35,
+          15,
+          27,
+          16,
+          20,
+          13
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00143",
+      "image": "images/pie_00143.png",
+      "params": {
+        "colors": [
+          "gray",
+          "blue",
+          "brown",
+          "purple",
+          "red",
+          "orange",
+          "teal"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          14,
+          53,
+          34,
+          29,
+          22,
+          41,
+          32
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment B",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00144",
+      "image": "images/pie_00144.png",
+      "params": {
+        "colors": [
+          "teal",
+          "green",
+          "gray",
+          "purple",
+          "orange",
+          "red",
+          "blue"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          24,
+          59,
+          35,
+          36,
+          42,
+          34,
+          50
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00145",
+      "image": "images/pie_00145.png",
+      "params": {
+        "colors": [
+          "green",
+          "orange",
+          "brown",
+          "purple",
+          "gray",
+          "red",
+          "teal"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          50,
+          13,
+          36,
+          42,
+          18,
+          23,
+          19
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment A",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00146",
+      "image": "images/pie_00146.png",
+      "params": {
+        "colors": [
+          "red",
+          "purple",
+          "gray",
+          "green",
+          "orange",
+          "teal",
+          "brown"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          59,
+          47,
+          5,
+          30,
+          13,
+          49,
+          39
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment E",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00147",
+      "image": "images/pie_00147.png",
+      "params": {
+        "colors": [
+          "purple",
+          "gray",
+          "green",
+          "brown",
+          "teal",
+          "orange",
+          "blue"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          42,
+          5,
+          11,
+          25,
+          52,
+          28,
+          35
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment F",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00148",
+      "image": "images/pie_00148.png",
+      "params": {
+        "colors": [
+          "red",
+          "green",
+          "teal",
+          "purple",
+          "orange",
+          "gray",
+          "blue"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          17,
+          48,
+          11,
+          16,
+          34,
+          57,
+          21
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "Segment C",
+      "category": "pie_chart",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "pie_00149",
+      "image": "images/pie_00149.png",
+      "params": {
+        "colors": [
+          "red",
+          "blue",
+          "orange",
+          "purple",
+          "green",
+          "brown",
+          "gray"
+        ],
+        "labels": [
+          "Segment A",
+          "Segment B",
+          "Segment C",
+          "Segment D",
+          "Segment E",
+          "Segment F",
+          "Segment G"
+        ],
+        "values": [
+          31,
+          38,
+          46,
+          14,
+          6,
+          28,
+          35
+        ]
+      },
+      "question": "Which segment is the largest? Answer with the segment label.",
+      "subtype": "largest_slice"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00150",
+      "image": "images/spatial_00150.png",
+      "params": {
+        "color_a": "brown",
+        "color_b": "green",
+        "n_shapes": 4,
+        "pos_a": [
+          3,
+          9
+        ],
+        "pos_b": [
+          7,
+          9
+        ]
+      },
+      "question": "Is the brown shape to the left of the green shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00151",
+      "image": "images/spatial_00151.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "blue",
+        "n_shapes": 4,
+        "pos_a": [
+          9,
+          9
+        ],
+        "pos_b": [
+          7,
+          9
+        ]
+      },
+      "question": "Is the green shape to the left of the blue shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00152",
+      "image": "images/spatial_00152.png",
+      "params": {
+        "color_a": "red",
+        "color_b": "brown",
+        "n_shapes": 4,
+        "pos_a": [
+          1,
+          1
+        ],
+        "pos_b": [
+          3,
+          5
+        ]
+      },
+      "question": "Is the red shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00153",
+      "image": "images/spatial_00153.png",
+      "params": {
+        "color_a": "gray",
+        "color_b": "purple",
+        "n_shapes": 4,
+        "pos_a": [
+          5,
+          1
+        ],
+        "pos_b": [
+          1,
+          5
+        ]
+      },
+      "question": "Is the gray shape to the left of the purple shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00154",
+      "image": "images/spatial_00154.png",
+      "params": {
+        "color_a": "blue",
+        "color_b": "brown",
+        "n_shapes": 4,
+        "pos_a": [
+          3,
+          1
+        ],
+        "pos_b": [
+          1,
+          1
+        ]
+      },
+      "question": "Is the blue shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00155",
+      "image": "images/spatial_00155.png",
+      "params": {
+        "color_a": "orange",
+        "color_b": "gray",
+        "n_shapes": 4,
+        "pos_a": [
+          7,
+          5
+        ],
+        "pos_b": [
+          9,
+          5
+        ]
+      },
+      "question": "Is the orange shape to the left of the gray shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00156",
+      "image": "images/spatial_00156.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "gray",
+        "n_shapes": 4,
+        "pos_a": [
+          3,
+          3
+        ],
+        "pos_b": [
+          9,
+          7
+        ]
+      },
+      "question": "Is the green shape to the left of the gray shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00157",
+      "image": "images/spatial_00157.png",
+      "params": {
+        "color_a": "blue",
+        "color_b": "purple",
+        "n_shapes": 4,
+        "pos_a": [
+          1,
+          9
+        ],
+        "pos_b": [
+          9,
+          3
+        ]
+      },
+      "question": "Is the blue shape to the left of the purple shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00158",
+      "image": "images/spatial_00158.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "red",
+        "n_shapes": 4,
+        "pos_a": [
+          3,
+          5
+        ],
+        "pos_b": [
+          7,
+          7
+        ]
+      },
+      "question": "Is the green shape to the left of the red shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "easy",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00159",
+      "image": "images/spatial_00159.png",
+      "params": {
+        "color_a": "purple",
+        "color_b": "brown",
+        "n_shapes": 4,
+        "pos_a": [
+          9,
+          5
+        ],
+        "pos_b": [
+          3,
+          5
+        ]
+      },
+      "question": "Is the purple shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00160",
+      "image": "images/spatial_00160.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "brown",
+        "n_shapes": 8,
+        "pos_a": [
+          5,
+          1
+        ],
+        "pos_b": [
+          7,
+          3
+        ]
+      },
+      "question": "Is the green shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00161",
+      "image": "images/spatial_00161.png",
+      "params": {
+        "color_a": "purple",
+        "color_b": "green",
+        "n_shapes": 8,
+        "pos_a": [
+          7,
+          5
+        ],
+        "pos_b": [
+          5,
+          7
+        ]
+      },
+      "question": "Is the purple shape to the left of the green shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00162",
+      "image": "images/spatial_00162.png",
+      "params": {
+        "color_a": "teal",
+        "color_b": "purple",
+        "n_shapes": 8,
+        "pos_a": [
+          9,
+          3
+        ],
+        "pos_b": [
+          1,
+          3
+        ]
+      },
+      "question": "Is the teal shape to the left of the purple shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00163",
+      "image": "images/spatial_00163.png",
+      "params": {
+        "color_a": "red",
+        "color_b": "teal",
+        "n_shapes": 8,
+        "pos_a": [
+          5,
+          1
+        ],
+        "pos_b": [
+          3,
+          9
+        ]
+      },
+      "question": "Is the red shape to the left of the teal shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00164",
+      "image": "images/spatial_00164.png",
+      "params": {
+        "color_a": "gray",
+        "color_b": "teal",
+        "n_shapes": 8,
+        "pos_a": [
+          3,
+          5
+        ],
+        "pos_b": [
+          1,
+          7
+        ]
+      },
+      "question": "Is the gray shape to the left of the teal shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00165",
+      "image": "images/spatial_00165.png",
+      "params": {
+        "color_a": "brown",
+        "color_b": "purple",
+        "n_shapes": 8,
+        "pos_a": [
+          3,
+          9
+        ],
+        "pos_b": [
+          9,
+          7
+        ]
+      },
+      "question": "Is the brown shape to the left of the purple shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00166",
+      "image": "images/spatial_00166.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "blue",
+        "n_shapes": 8,
+        "pos_a": [
+          1,
+          3
+        ],
+        "pos_b": [
+          7,
+          3
+        ]
+      },
+      "question": "Is the green shape to the left of the blue shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00167",
+      "image": "images/spatial_00167.png",
+      "params": {
+        "color_a": "blue",
+        "color_b": "purple",
+        "n_shapes": 8,
+        "pos_a": [
+          9,
+          1
+        ],
+        "pos_b": [
+          5,
+          3
+        ]
+      },
+      "question": "Is the blue shape to the left of the purple shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00168",
+      "image": "images/spatial_00168.png",
+      "params": {
+        "color_a": "teal",
+        "color_b": "green",
+        "n_shapes": 8,
+        "pos_a": [
+          5,
+          3
+        ],
+        "pos_b": [
+          9,
+          3
+        ]
+      },
+      "question": "Is the teal shape to the left of the green shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "medium",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00169",
+      "image": "images/spatial_00169.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "purple",
+        "n_shapes": 8,
+        "pos_a": [
+          5,
+          1
+        ],
+        "pos_b": [
+          9,
+          7
+        ]
+      },
+      "question": "Is the green shape to the left of the purple shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00170",
+      "image": "images/spatial_00170.png",
+      "params": {
+        "color_a": "green",
+        "color_b": "teal",
+        "n_shapes": 14,
+        "pos_a": [
+          9,
+          5
+        ],
+        "pos_b": [
+          5,
+          3
+        ]
+      },
+      "question": "Is the green shape to the left of the teal shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00171",
+      "image": "images/spatial_00171.png",
+      "params": {
+        "color_a": "gray",
+        "color_b": "orange",
+        "n_shapes": 14,
+        "pos_a": [
+          1,
+          3
+        ],
+        "pos_b": [
+          7,
+          7
+        ]
+      },
+      "question": "Is the gray shape to the left of the orange shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00172",
+      "image": "images/spatial_00172.png",
+      "params": {
+        "color_a": "gray",
+        "color_b": "brown",
+        "n_shapes": 14,
+        "pos_a": [
+          9,
+          5
+        ],
+        "pos_b": [
+          1,
+          3
+        ]
+      },
+      "question": "Is the gray shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00173",
+      "image": "images/spatial_00173.png",
+      "params": {
+        "color_a": "red",
+        "color_b": "orange",
+        "n_shapes": 14,
+        "pos_a": [
+          1,
+          3
+        ],
+        "pos_b": [
+          7,
+          5
+        ]
+      },
+      "question": "Is the red shape to the left of the orange shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00174",
+      "image": "images/spatial_00174.png",
+      "params": {
+        "color_a": "purple",
+        "color_b": "orange",
+        "n_shapes": 14,
+        "pos_a": [
+          9,
+          1
+        ],
+        "pos_b": [
+          7,
+          1
+        ]
+      },
+      "question": "Is the purple shape to the left of the orange shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00175",
+      "image": "images/spatial_00175.png",
+      "params": {
+        "color_a": "gray",
+        "color_b": "green",
+        "n_shapes": 14,
+        "pos_a": [
+          9,
+          3
+        ],
+        "pos_b": [
+          7,
+          1
+        ]
+      },
+      "question": "Is the gray shape to the left of the green shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00176",
+      "image": "images/spatial_00176.png",
+      "params": {
+        "color_a": "purple",
+        "color_b": "brown",
+        "n_shapes": 14,
+        "pos_a": [
+          5,
+          7
+        ],
+        "pos_b": [
+          1,
+          9
+        ]
+      },
+      "question": "Is the purple shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00177",
+      "image": "images/spatial_00177.png",
+      "params": {
+        "color_a": "red",
+        "color_b": "brown",
+        "n_shapes": 14,
+        "pos_a": [
+          5,
+          1
+        ],
+        "pos_b": [
+          1,
+          3
+        ]
+      },
+      "question": "Is the red shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "yes",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00178",
+      "image": "images/spatial_00178.png",
+      "params": {
+        "color_a": "brown",
+        "color_b": "gray",
+        "n_shapes": 14,
+        "pos_a": [
+          3,
+          7
+        ],
+        "pos_b": [
+          7,
+          5
+        ]
+      },
+      "question": "Is the brown shape to the left of the gray shape? Answer yes or no.",
+      "subtype": "left_of"
+    },
+    {
+      "answer": "no",
+      "category": "spatial",
+      "difficulty": "hard",
+      "ground_truth_source": "generator_parameters",
+      "id": "spatial_00179",
+      "image": "images/spatial_00179.png",
+      "params": {
+        "color_a": "teal",
+        "color_b": "brown",
+        "n_shapes": 14,
+        "pos_a": [
+          9,
+          9
+        ],
+        "pos_b": [
+          3,
+          9
+        ]
+      },
+      "question": "Is the teal shape to the left of the brown shape? Answer yes or no.",
+      "subtype": "left_of"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "seed": 2026,
+  "out_dir": "dataset",
+  "tasks": [
+    {"category": "bar_chart",   "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "shape_count", "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "line_chart",  "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "presence",    "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "pie_chart",   "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "spatial",     "counts": {"easy": 10, "medium": 10, "hard": 10}}
+  ]
+}

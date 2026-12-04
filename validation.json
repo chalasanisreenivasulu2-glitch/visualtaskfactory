@@ -1,0 +1,971 @@
+{
+  "dataset_seed": 2026,
+  "num_tasks": 180,
+  "results": {
+    "bar_00000": {
+      "status": "agree",
+      "stored_answer": "Item B",
+      "validator_answer": "Item B"
+    },
+    "bar_00001": {
+      "status": "agree",
+      "stored_answer": "76",
+      "tolerance": 2,
+      "validator_answer": "76.2"
+    },
+    "bar_00002": {
+      "status": "agree",
+      "stored_answer": "25",
+      "tolerance": 2,
+      "validator_answer": "25.1"
+    },
+    "bar_00003": {
+      "status": "agree",
+      "stored_answer": "Item A",
+      "validator_answer": "Item A"
+    },
+    "bar_00004": {
+      "status": "agree",
+      "stored_answer": "54",
+      "tolerance": 2,
+      "validator_answer": "54.1"
+    },
+    "bar_00005": {
+      "status": "agree",
+      "stored_answer": "Item A",
+      "validator_answer": "Item A"
+    },
+    "bar_00006": {
+      "status": "agree",
+      "stored_answer": "Item C",
+      "validator_answer": "Item C"
+    },
+    "bar_00007": {
+      "status": "agree",
+      "stored_answer": "97",
+      "tolerance": 2,
+      "validator_answer": "97.1"
+    },
+    "bar_00008": {
+      "status": "agree",
+      "stored_answer": "66",
+      "tolerance": 2,
+      "validator_answer": "66.1"
+    },
+    "bar_00009": {
+      "status": "agree",
+      "stored_answer": "28",
+      "tolerance": 2,
+      "validator_answer": "28.1"
+    },
+    "bar_00010": {
+      "status": "agree",
+      "stored_answer": "Item B",
+      "validator_answer": "Item B"
+    },
+    "bar_00011": {
+      "status": "agree",
+      "stored_answer": "42",
+      "tolerance": 2,
+      "validator_answer": "42.2"
+    },
+    "bar_00012": {
+      "status": "agree",
+      "stored_answer": "Item A",
+      "validator_answer": "Item A"
+    },
+    "bar_00013": {
+      "status": "agree",
+      "stored_answer": "Item B",
+      "validator_answer": "Item B"
+    },
+    "bar_00014": {
+      "status": "agree",
+      "stored_answer": "Item A",
+      "validator_answer": "Item A"
+    },
+    "bar_00015": {
+      "status": "agree",
+      "stored_answer": "30",
+      "tolerance": 2,
+      "validator_answer": "30.1"
+    },
+    "bar_00016": {
+      "status": "agree",
+      "stored_answer": "Item D",
+      "validator_answer": "Item D"
+    },
+    "bar_00017": {
+      "status": "agree",
+      "stored_answer": "46",
+      "tolerance": 2,
+      "validator_answer": "46.1"
+    },
+    "bar_00018": {
+      "status": "agree",
+      "stored_answer": "61",
+      "tolerance": 2,
+      "validator_answer": "61.2"
+    },
+    "bar_00019": {
+      "status": "agree",
+      "stored_answer": "73",
+      "tolerance": 2,
+      "validator_answer": "73.1"
+    },
+    "bar_00020": {
+      "status": "agree",
+      "stored_answer": "Item F",
+      "validator_answer": "Item F"
+    },
+    "bar_00021": {
+      "status": "agree",
+      "stored_answer": "50",
+      "tolerance": 2,
+      "validator_answer": "50.0"
+    },
+    "bar_00022": {
+      "status": "agree",
+      "stored_answer": "Item F",
+      "validator_answer": "Item F"
+    },
+    "bar_00023": {
+      "status": "agree",
+      "stored_answer": "Item G",
+      "validator_answer": "Item G"
+    },
+    "bar_00024": {
+      "status": "agree",
+      "stored_answer": "51",
+      "tolerance": 2,
+      "validator_answer": "51.1"
+    },
+    "bar_00025": {
+      "status": "agree",
+      "stored_answer": "19",
+      "tolerance": 2,
+      "validator_answer": "19.3"
+    },
+    "bar_00026": {
+      "status": "agree",
+      "stored_answer": "51",
+      "tolerance": 2,
+      "validator_answer": "51.2"
+    },
+    "bar_00027": {
+      "status": "agree",
+      "stored_answer": "Item E",
+      "validator_answer": "Item E"
+    },
+    "bar_00028": {
+      "status": "agree",
+      "stored_answer": "Item E",
+      "validator_answer": "Item E"
+    },
+    "bar_00029": {
+      "status": "agree",
+      "stored_answer": "Item C",
+      "validator_answer": "Item C"
+    },
+    "line_00060": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00061": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00062": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00063": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00064": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00065": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00066": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00067": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00068": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00069": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00070": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00071": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00072": {
+      "status": "agree",
+      "stored_answer": "Jun",
+      "validator_answer": "Jun"
+    },
+    "line_00073": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00074": {
+      "status": "agree",
+      "stored_answer": "Jan",
+      "validator_answer": "Jan"
+    },
+    "line_00075": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00076": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00077": {
+      "status": "agree",
+      "stored_answer": "May",
+      "validator_answer": "May"
+    },
+    "line_00078": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00079": {
+      "status": "agree",
+      "stored_answer": "Jun",
+      "validator_answer": "Jun"
+    },
+    "line_00080": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00081": {
+      "status": "agree",
+      "stored_answer": "Oct",
+      "validator_answer": "Oct"
+    },
+    "line_00082": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00083": {
+      "status": "agree",
+      "stored_answer": "May",
+      "validator_answer": "May"
+    },
+    "line_00084": {
+      "status": "agree",
+      "stored_answer": "Nov",
+      "validator_answer": "Nov"
+    },
+    "line_00085": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00086": {
+      "status": "agree",
+      "stored_answer": "Nov",
+      "validator_answer": "Nov"
+    },
+    "line_00087": {
+      "status": "agree",
+      "stored_answer": "Sep",
+      "validator_answer": "Sep"
+    },
+    "line_00088": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00089": {
+      "status": "agree",
+      "stored_answer": "Dec",
+      "validator_answer": "Dec"
+    },
+    "pie_00120": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00121": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00122": {
+      "status": "agree",
+      "stored_answer": "Segment C",
+      "validator_answer": "Segment C"
+    },
+    "pie_00123": {
+      "status": "agree",
+      "stored_answer": "Segment C",
+      "validator_answer": "Segment C"
+    },
+    "pie_00124": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00125": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00126": {
+      "status": "agree",
+      "stored_answer": "Segment C",
+      "validator_answer": "Segment C"
+    },
+    "pie_00127": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00128": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00129": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00130": {
+      "status": "agree",
+      "stored_answer": "Segment D",
+      "validator_answer": "Segment D"
+    },
+    "pie_00131": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00132": {
+      "status": "agree",
+      "stored_answer": "Segment C",
+      "validator_answer": "Segment C"
+    },
+    "pie_00133": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00134": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00135": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00136": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00137": {
+      "status": "agree",
+      "stored_answer": "Segment C",
+      "validator_answer": "Segment C"
+    },
+    "pie_00138": {
+      "status": "agree",
+      "stored_answer": "Segment E",
+      "validator_answer": "Segment E"
+    },
+    "pie_00139": {
+      "status": "agree",
+      "stored_answer": "Segment D",
+      "validator_answer": "Segment D"
+    },
+    "pie_00140": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00141": {
+      "status": "agree",
+      "stored_answer": "Segment G",
+      "validator_answer": "Segment G"
+    },
+    "pie_00142": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00143": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00144": {
+      "status": "agree",
+      "stored_answer": "Segment B",
+      "validator_answer": "Segment B"
+    },
+    "pie_00145": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00146": {
+      "status": "agree",
+      "stored_answer": "Segment A",
+      "validator_answer": "Segment A"
+    },
+    "pie_00147": {
+      "status": "agree",
+      "stored_answer": "Segment E",
+      "validator_answer": "Segment E"
+    },
+    "pie_00148": {
+      "status": "agree",
+      "stored_answer": "Segment F",
+      "validator_answer": "Segment F"
+    },
+    "pie_00149": {
+      "status": "agree",
+      "stored_answer": "Segment C",
+      "validator_answer": "Segment C"
+    },
+    "presence_00090": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00091": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00092": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00093": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00094": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00095": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00096": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00097": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00098": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00099": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00100": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00101": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00102": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00103": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00104": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00105": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00106": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00107": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00108": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00109": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00110": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00111": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "presence_00112": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00113": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00114": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00115": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00116": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00117": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00118": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "presence_00119": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "shapes_00030": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00031": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00032": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00033": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00034": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00035": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00036": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00037": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00038": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00039": {
+      "status": "agree",
+      "stored_answer": "4",
+      "validator_answer": "4"
+    },
+    "shapes_00040": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00041": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00042": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00043": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00044": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00045": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00046": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00047": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00048": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00049": {
+      "status": "agree",
+      "stored_answer": "9",
+      "validator_answer": "9"
+    },
+    "shapes_00050": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00051": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00052": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00053": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00054": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00055": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00056": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00057": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00058": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "shapes_00059": {
+      "status": "agree",
+      "stored_answer": "16",
+      "validator_answer": "16"
+    },
+    "spatial_00150": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00151": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00152": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00153": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00154": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00155": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00156": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00157": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00158": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00159": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00160": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00161": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00162": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00163": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00164": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00165": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00166": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00167": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00168": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00169": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00170": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00171": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00172": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00173": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00174": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00175": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00176": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00177": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    },
+    "spatial_00178": {
+      "status": "agree",
+      "stored_answer": "yes",
+      "validator_answer": "yes"
+    },
+    "spatial_00179": {
+      "status": "agree",
+      "stored_answer": "no",
+      "validator_answer": "no"
+    }
+  },
+  "summary": {
+    "bar_chart/tallest": {
+      "agree": 15
+    },
+    "bar_chart/value_of": {
+      "agree": 15
+    },
+    "line_chart/peak": {
+      "agree": 11
+    },
+    "line_chart/trough": {
+      "agree": 19
+    },
+    "pie_chart/largest_slice": {
+      "agree": 30
+    },
+    "presence/yes_no": {
+      "agree": 30
+    },
+    "shape_count/count_blue": {
+      "agree": 2
+    },
+    "shape_count/count_brown": {
+      "agree": 3
+    },
+    "shape_count/count_gray": {
+      "agree": 4
+    },
+    "shape_count/count_green": {
+      "agree": 4
+    },
+    "shape_count/count_orange": {
+      "agree": 8
+    },
+    "shape_count/count_purple": {
+      "agree": 2
+    },
+    "shape_count/count_red": {
+      "agree": 5
+    },
+    "shape_count/count_teal": {
+      "agree": 2
+    },
+    "spatial/left_of": {
+      "agree": 30
+    }
+  },
+  "totals": {
+    "agree": 180
+  }
+}
