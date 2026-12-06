@@ -171,7 +171,7 @@ Do not commit an API key to this repository. The evaluation reads the key from t
 **How reference answers are established.** Each answer is computed from the parameters used to draw the chart, not from a model. The stored answers are then checked by a separate validator that reads only the image, using pixel masks for bar heights and gridlines, and OCR for labels. The validator never reads the stored parameters.
 
 - Easy business set (90 tasks): 87 verified and in agreement, 0 disagreements. Three four-slice pie charts were left unverified because one label could not be read, and they are reported as unverified rather than counted as correct.
-- Hard business set (60 tasks): 60 of 60 verified and in agreement.
+- Hard business set (60 tasks): 30 verified and in agreement, 30 dense-line peak tasks unverified, and 0 disagreements. The validator fails closed rather than guessing when it cannot reliably read a peak.
 - Planted-error tests: each task type was tested by planting a wrong answer, including a second-highest bar in a near-tie. The validator flagged every planted error.
 
 **Results on the business sets.**
@@ -194,6 +194,7 @@ The easy set scores were first reported lower because of two scoring errors, bot
 
 **Limitations.**
 - Three four-slice pie tasks remain unverified on the easy set.
+- The current hard-business validation run leaves all 30 `dense_line/peak_neartie` tasks unverified; no disagreements were reported.
 - The tolerance is set by the chart's resolution, so a different chart size would change it.
 - Each model was run once per set.
 - Only three Claude models were evaluated on the business sets.

@@ -1,0 +1,308 @@
+{
+  "dataset_seed": 2026,
+  "num_tasks": 60,
+  "results": {
+    "densebar_00000": {
+      "status": "agree",
+      "stored_answer": "256",
+      "tolerance": 5.0,
+      "validator_answer": "255.0"
+    },
+    "densebar_00001": {
+      "status": "agree",
+      "stored_answer": "209",
+      "tolerance": 5.5,
+      "validator_answer": "207.6"
+    },
+    "densebar_00002": {
+      "status": "agree",
+      "stored_answer": "Pacific",
+      "validator_answer": "Pacific"
+    },
+    "densebar_00003": {
+      "status": "agree",
+      "stored_answer": "North",
+      "validator_answer": "North"
+    },
+    "densebar_00004": {
+      "status": "agree",
+      "stored_answer": "161",
+      "tolerance": 4.2,
+      "validator_answer": "161.0"
+    },
+    "densebar_00005": {
+      "status": "agree",
+      "stored_answer": "224",
+      "tolerance": 4.7,
+      "validator_answer": "223.1"
+    },
+    "densebar_00006": {
+      "status": "agree",
+      "stored_answer": "273",
+      "tolerance": 4.1,
+      "validator_answer": "273.1"
+    },
+    "densebar_00007": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "densebar_00008": {
+      "status": "agree",
+      "stored_answer": "North",
+      "validator_answer": "North"
+    },
+    "densebar_00009": {
+      "status": "agree",
+      "stored_answer": "82",
+      "tolerance": 3.3,
+      "validator_answer": "81.6"
+    },
+    "densebar_00010": {
+      "status": "agree",
+      "stored_answer": "102",
+      "tolerance": 4.4,
+      "validator_answer": "103.8"
+    },
+    "densebar_00011": {
+      "status": "agree",
+      "stored_answer": "West",
+      "validator_answer": "West"
+    },
+    "densebar_00012": {
+      "status": "agree",
+      "stored_answer": "North",
+      "validator_answer": "North"
+    },
+    "densebar_00013": {
+      "status": "agree",
+      "stored_answer": "69",
+      "tolerance": 3.9,
+      "validator_answer": "69.1"
+    },
+    "densebar_00014": {
+      "status": "agree",
+      "stored_answer": "64",
+      "tolerance": 5.4,
+      "validator_answer": "65.2"
+    },
+    "densebar_00015": {
+      "status": "agree",
+      "stored_answer": "88",
+      "tolerance": 4.8,
+      "validator_answer": "87.2"
+    },
+    "densebar_00016": {
+      "status": "agree",
+      "stored_answer": "Atlantic",
+      "validator_answer": "Atlantic"
+    },
+    "densebar_00017": {
+      "status": "agree",
+      "stored_answer": "134",
+      "tolerance": 4.4,
+      "validator_answer": "135.1"
+    },
+    "densebar_00018": {
+      "status": "agree",
+      "stored_answer": "North",
+      "validator_answer": "North"
+    },
+    "densebar_00019": {
+      "status": "agree",
+      "stored_answer": "99",
+      "tolerance": 4.8,
+      "validator_answer": "98.6"
+    },
+    "densebar_00020": {
+      "status": "agree",
+      "stored_answer": "West",
+      "validator_answer": "West"
+    },
+    "densebar_00021": {
+      "status": "agree",
+      "stored_answer": "183",
+      "tolerance": 3.4,
+      "validator_answer": "183.2"
+    },
+    "densebar_00022": {
+      "status": "agree",
+      "stored_answer": "99",
+      "tolerance": 5.4,
+      "validator_answer": "97.7"
+    },
+    "densebar_00023": {
+      "status": "agree",
+      "stored_answer": "272",
+      "tolerance": 4.0,
+      "validator_answer": "271.8"
+    },
+    "densebar_00024": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "densebar_00025": {
+      "status": "agree",
+      "stored_answer": "239",
+      "tolerance": 3.4,
+      "validator_answer": "237.9"
+    },
+    "densebar_00026": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "densebar_00027": {
+      "status": "agree",
+      "stored_answer": "Central",
+      "validator_answer": "Central"
+    },
+    "densebar_00028": {
+      "status": "agree",
+      "stored_answer": "226",
+      "tolerance": 4.2,
+      "validator_answer": "226.6"
+    },
+    "densebar_00029": {
+      "status": "agree",
+      "stored_answer": "North",
+      "validator_answer": "North"
+    },
+    "denseline_00030": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00031": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00032": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00033": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00034": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00035": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00036": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00037": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00038": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00039": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00040": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00041": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00042": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00043": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00044": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00045": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00046": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00047": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00048": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00049": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00050": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00051": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00052": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00053": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00054": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00055": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00056": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00057": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00058": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    },
+    "denseline_00059": {
+      "reason": "month labels incomplete or out of order: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun', 'Jul', 'Aug', 'Oct', 'Nov', 'Dec']",
+      "status": "unverified"
+    }
+  },
+  "summary": {
+    "dense_bar/difference": {
+      "agree": 17
+    },
+    "dense_bar/tallest_neartie": {
+      "agree": 13
+    },
+    "dense_line/peak_neartie": {
+      "unverified": 30
+    }
+  },
+  "totals": {
+    "agree": 30,
+    "unverified": 30
+  }
+}
