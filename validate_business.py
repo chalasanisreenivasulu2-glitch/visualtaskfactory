@@ -200,6 +200,42 @@ def line_color(img):
     return best if counts[best] > 200 else None
 
 
+def recover_one_missing_month(lw, labels):
+    """Recover one missed month label from an otherwise ordered OCR sequence.
+
+    Tesseract can miss a small label such as ``Sep`` even when the other eleven
+    labels are readable. We only synthesize a label when exactly one expected
+    month is absent, every detected label is unique, and the detected labels
+    appear left-to-right in the expected order. The missing x-position is
+    interpolated from its neighboring labels; no recovery is attempted for
+    multiple gaps, duplicates, or out-of-order OCR.
+    """
+    if len(lw) != len({w["text"] for w in lw}):
+        return None
+    by_x = sorted(lw, key=lambda w: w["cx"])
+    detected = [w["text"] for w in by_x]
+    missing = [lab for lab in labels if lab not in detected]
+    if len(missing) != 1 or len(detected) != len(labels) - 1:
+        return None
+    expected_without_missing = [lab for lab in labels if lab != missing[0]]
+    if detected != expected_without_missing:
+        return None
+
+    idx = labels.index(missing[0])
+    if idx == 0:
+        x = by_x[0]["cx"] - (by_x[1]["cx"] - by_x[0]["cx"])
+        cy = by_x[0]["cy"]
+    elif idx == len(labels) - 1:
+        x = by_x[-1]["cx"] + (by_x[-1]["cx"] - by_x[-2]["cx"])
+        cy = by_x[-1]["cy"]
+    else:
+        left = by_x[idx - 1]
+        right = by_x[idx]
+        x = (left["cx"] + right["cx"]) / 2
+        cy = (left["cy"] + right["cy"]) / 2
+    return by_x[:idx] + [{"text": missing[0], "cx": x, "cy": cy}] + by_x[idx:]
+
+
 def validate_monthly_line(img, task):
     labels = task["label_set"]
     hx = line_color(img)
@@ -211,10 +247,16 @@ def validate_monthly_line(img, task):
     markers = components(ndimage.binary_opening(mask, structure=disc), min_area=20)
     words = ocr_words(img, passes=((3, 11), (4, 11), (3, 12), (4, 12)))
     lw = label_words(words, labels)
-    found = sorted({w["text"] for w in lw}, key=labels.index)
-    if found != labels[: len(found)] or len(found) < 2:
-        return None, f"month labels incomplete or out of order: {found}"
-    if len(lw) != len(found):
+    ordered_lw = sorted(lw, key=lambda w: w["cx"])
+    found = [w["text"] for w in ordered_lw]
+    if found != labels:
+        recovered = recover_one_missing_month(ordered_lw, labels)
+        if recovered is None:
+            return None, f"month labels incomplete or out of order: {found}"
+        lw = recovered
+    else:
+        lw = ordered_lw
+    if len(lw) != len(set(w["text"] for w in lw)):
         return None, "duplicate month labels detected"
     if len(markers) != len(labels):
         return None, f"found {len(markers)} markers for {len(labels)} labels"

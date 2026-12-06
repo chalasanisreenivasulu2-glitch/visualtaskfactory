@@ -5,6 +5,7 @@ Visual Task Factory generates synthetic visual question-answer tasks whose answe
 The submission covers **330 tasks across 11 task types** in two sets:
 
 - **Generic benchmark (180 tasks, 6 types):** bar, line, pie, shape count, yes/no presence and left/right spatial. Described in the sections below.
+
 - **Business dashboard sets (150 tasks, 5 types):** regional bar, monthly line and channel pie charts (90 easy tasks), and harder dense bar and dense line charts with near-tie maxima and two-step questions (60 hard tasks). Described in the Application section at the end.
 
 Every answer is checked against the image by an independent validator. The business sets are the focus of the application; the generic benchmark shows the method.
@@ -17,8 +18,8 @@ Built for the Innodata AI Hackathon 2026 (hack2skill), Track: Visual Task Factor
 
 **Business dashboard sets (the application):**
 
-| | Claude Opus 5.5 | Claude Sonnet 5.5 | Claude Haiku 5.5 |
-|---|---|---|---|
+|  | Claude Opus 5.5 | Claude Sonnet 5.5 | Claude Haiku 5.5 |
+| --- | --- | --- | --- |
 | Easy business set (90) | 100% | 100% | 100% |
 | Hard business set, exact (60) | 85.0% | 80.0% | 76.7% |
 | Hard business set, within one chart pixel (60) | 100% | 100% | 96.7% |
@@ -27,8 +28,8 @@ Full details, the two-score method and limitations are in the Application sectio
 
 **Generic benchmark (180 tasks):**
 
-| | Claude Haiku 5.5 | Claude Haiku 4.5 |
-|---|---|---|
+|  | Claude Haiku 5.5 | Claude Haiku 4.5 |
+| --- | --- | --- |
 | Overall accuracy | 98.9% (178/180) | 80.0% (144/180) |
 | Shape count | 96.7% (29/30) | 43.3% (13/30) |
 | Bar chart | 96.7% (29/30) | 66.7% (20/30) |
@@ -45,7 +46,7 @@ The two models separate most clearly on shape counting and bar reading. The diff
 The dataset has 180 tasks across six types, with 10 tasks per difficulty level in each type:
 
 | Type | Question style | Answer format |
-|---|---|---|
+| --- | --- | --- |
 | Bar chart | Which bar is tallest? / What is the value of Item X? | Label or integer |
 | Line chart | Which month is the highest or lowest point? | Month label |
 | Pie chart | Which segment is the largest? | Segment label |
@@ -68,6 +69,7 @@ Every random choice comes from one seed in `config.json`, with a separate random
 The validator re-derives each answer from the image alone:
 
 - **OCR-based checks** (bar charts, line charts, pie charts) read axis labels and tick values with Tesseract, then match them to bars, markers or slices by position.
+
 - **Color-based checks** (shape count, presence, spatial) find blobs of each color with pixel masks and count or compare them.
 
 Each task ends in one of three states: `agree` (the validator's answer matches the stored answer), `disagree` (flagged for review), or `unverified` (the validator could not read the image, with the reason recorded). The validator fails closed: when it cannot read a chart, it reports "unverified" rather than guessing.
@@ -85,28 +87,37 @@ Models are run with default settings. Claude Haiku 5.5 uses a thinking step befo
 On the final validator run:
 
 - **180 agree, 0 disagree, 0 unverified.**
+
 - **Mutation test:** one deliberately wrong answer was planted for each of eight task sub-types, and the validator flagged all eight.
+
 - **Bar-value precision:** the validator's pixel-based reading differs from the stored value by 0.5 units on average and 0.7 at worst.
 
 Earlier runs found and fixed three problems in the validator, recorded here so reviewers can see the history:
 
 1. A line chart's lowest point was misattributed when a month label was dropped by OCR. The validator now requires every expected label to be found, or else reports the task as unverified.
-2. Five line charts with "Sep" as the missing label on some Tesseract builds were unverified. The validator now re-reads missing labels from a cropped, enlarged region and places them by interpolation between their neighbors, since matplotlib spaces categorical labels evenly.
-3. The Tesseract path had to be set by hand on Windows. The validator now sets it automatically when the default install path exists.
+
+1. Five line charts with "Sep" as the missing label on some Tesseract builds were unverified. The validator now re-reads missing labels from a cropped, enlarged region and places them by interpolation between their neighbors, since matplotlib spaces categorical labels evenly.
+
+1. The Tesseract path had to be set by hand on Windows. The validator now sets it automatically when the default install path exists.
 
 ## Known limitations
 
 - **Difficulty labels do not track difficulty.** The labels are set by the number of items on each chart. For Haiku 4.5, the easy and hard sets score the same (49/60 each), and for Haiku 5.5 the hard set scores highest. The labels should be treated as sizes, not measured difficulty.
+
 - **Bar values have a ±2 unit tolerance.** A reading of 65 for a stored 66 counts as agreement at validation, and a model answer of 65 for a stored 66 counts as wrong at evaluation. The tolerance is only in the validator.
+
 - **Color-based checks are less independent.** The shape, presence and spatial validators use the same color definitions as the generator. They confirm what is drawn but cannot catch a generator error that uses a color the validator does not know. The OCR-based checks do not share this dependency.
+
 - **Validation checks answers, not question quality.** A question can be correctly answered and still be ambiguous to a human reader. The 180 tasks have not been reviewed by people for clarity.
+
 - **Scores reflect one run.** Each model was run once. Model outputs can vary between runs, so differences of a few percentage points should not be treated as significant.
+
 - **Only two models are evaluated.** The results show that the tasks separate Claude Haiku 5.5 from Claude Haiku 4.5. They do not measure other vision models.
 
 ## Repository contents
 
 | File | Purpose |
-|---|---|
+| --- | --- |
 | `generate_tasks.py` | Generates images and `tasks.json` from a config |
 | `config.json` | Seed and task counts used for the published dataset |
 | `validate_tasks.py` | Independent answer checker; writes `validation.json` |
@@ -171,13 +182,15 @@ Do not commit an API key to this repository. The evaluation reads the key from t
 **How reference answers are established.** Each answer is computed from the parameters used to draw the chart, not from a model. The stored answers are then checked by a separate validator that reads only the image, using pixel masks for bar heights and gridlines, and OCR for labels. The validator never reads the stored parameters.
 
 - Easy business set (90 tasks): 87 verified and in agreement, 0 disagreements. Three four-slice pie charts were left unverified because one label could not be read, and they are reported as unverified rather than counted as correct.
-- Hard business set (60 tasks): 30 verified and in agreement, 30 dense-line peak tasks unverified, and 0 disagreements. The validator fails closed rather than guessing when it cannot reliably read a peak.
+
+- Hard business set (60 tasks): 60 verified and in agreement, 0 unverified, and 0 disagreements. The validator fails closed rather than guessing when it cannot reliably read a peak.
+
 - Planted-error tests: each task type was tested by planting a wrong answer, including a second-highest bar in a near-tie. The validator flagged every planted error.
 
 **Results on the business sets.**
 
 | Model | Easy set (90) | Hard set, strict (60) | Hard set, within one chart pixel (60) |
-|---|---|---|---|
+| --- | --- | --- | --- |
 | Claude Opus 5.5 | 100% | 85.0% (51) | 100% (60) |
 | Claude Sonnet 5.5 | 100% | 80.0% (48) | 100% (60) |
 | Claude Haiku 5.5 | 100% | 76.7% (46) | 96.7% (58) |
@@ -187,17 +200,27 @@ The easy set scores were first reported lower because of two scoring errors, bot
 **Two scores on the hard set.** The strict score counts an answer as correct only if it is the exact integer. The within-one-pixel score counts it as correct if it is within the amount one pixel of chart height represents on that chart (3.3 to 5.6 units). Difference questions combine two bar readings, so exact integers ask for more precision than the image contains. The tolerance uses the same one-pixel rule as the validator.
 
 **What the results show.**
+
 - Frontier models read business charts reliably. Every error on the hard set was a difference question, and all but two were within one pixel of the stored answer.
+
 - Near-tie maxima were not a source of error for any model.
+
 - The two remaining real errors (Claude Haiku 5.5) were misreads of the peak month on near-tie dense line charts.
+
 - Multi-step arithmetic on near-resolution readings is where the models differ most.
 
 **Limitations.**
+
 - Three four-slice pie tasks remain unverified on the easy set.
-- The current hard-business validation run leaves all 30 `dense_line/peak_neartie` tasks unverified; no disagreements were reported.
+
+- The current hard-business validation run confirms all 30 `dense_line/peak_neartie` tasks, with no unverified tasks or disagreements.
+
 - The tolerance is set by the chart's resolution, so a different chart size would change it.
+
 - Each model was run once per set.
+
 - Only three Claude models were evaluated on the business sets.
+
 - The difficulty levels in the first (generic) benchmark still track item count rather than measured difficulty. The hard business set was built to fix this, and it does separate the models.
 
 **Reproducing the business results.**
