@@ -1,0 +1,491 @@
+{
+  "dataset_seed": 2026,
+  "num_tasks": 90,
+  "results": {
+    "bar_00000": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00001": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00002": {
+      "status": "agree",
+      "stored_answer": "890",
+      "tolerance": 3.1,
+      "validator_answer": "891.1"
+    },
+    "bar_00003": {
+      "status": "agree",
+      "stored_answer": "200",
+      "tolerance": 1.7,
+      "validator_answer": "200.4"
+    },
+    "bar_00004": {
+      "status": "agree",
+      "stored_answer": "South",
+      "validator_answer": "South"
+    },
+    "bar_00005": {
+      "status": "agree",
+      "stored_answer": "North",
+      "validator_answer": "North"
+    },
+    "bar_00006": {
+      "status": "agree",
+      "stored_answer": "200",
+      "tolerance": 3.0,
+      "validator_answer": "200.0"
+    },
+    "bar_00007": {
+      "status": "agree",
+      "stored_answer": "250",
+      "tolerance": 1.4,
+      "validator_answer": "250.0"
+    },
+    "bar_00008": {
+      "status": "agree",
+      "stored_answer": "650",
+      "tolerance": 3.0,
+      "validator_answer": "649.1"
+    },
+    "bar_00009": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00010": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00011": {
+      "status": "agree",
+      "stored_answer": "680",
+      "tolerance": 2.4,
+      "validator_answer": "681.0"
+    },
+    "bar_00012": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00013": {
+      "status": "agree",
+      "stored_answer": "620",
+      "tolerance": 2.2,
+      "validator_answer": "619.9"
+    },
+    "bar_00014": {
+      "status": "agree",
+      "stored_answer": "140",
+      "tolerance": 2.6,
+      "validator_answer": "141.3"
+    },
+    "bar_00015": {
+      "status": "agree",
+      "stored_answer": "West",
+      "validator_answer": "West"
+    },
+    "bar_00016": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00017": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00018": {
+      "status": "agree",
+      "stored_answer": "600",
+      "tolerance": 2.1,
+      "validator_answer": "601.4"
+    },
+    "bar_00019": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00020": {
+      "status": "agree",
+      "stored_answer": "Central",
+      "validator_answer": "Central"
+    },
+    "bar_00021": {
+      "status": "agree",
+      "stored_answer": "East",
+      "validator_answer": "East"
+    },
+    "bar_00022": {
+      "status": "agree",
+      "stored_answer": "West",
+      "validator_answer": "West"
+    },
+    "bar_00023": {
+      "status": "agree",
+      "stored_answer": "280",
+      "tolerance": 1.9,
+      "validator_answer": "280.3"
+    },
+    "bar_00024": {
+      "status": "agree",
+      "stored_answer": "860",
+      "tolerance": 3.0,
+      "validator_answer": "861.7"
+    },
+    "bar_00025": {
+      "status": "agree",
+      "stored_answer": "410",
+      "tolerance": 2.9,
+      "validator_answer": "411.6"
+    },
+    "bar_00026": {
+      "status": "agree",
+      "stored_answer": "450",
+      "tolerance": 2.8,
+      "validator_answer": "451.6"
+    },
+    "bar_00027": {
+      "status": "agree",
+      "stored_answer": "200",
+      "tolerance": 2.8,
+      "validator_answer": "200.0"
+    },
+    "bar_00028": {
+      "status": "agree",
+      "stored_answer": "310",
+      "tolerance": 3.0,
+      "validator_answer": "310.0"
+    },
+    "bar_00029": {
+      "status": "agree",
+      "stored_answer": "450",
+      "tolerance": 2.1,
+      "validator_answer": "451.1"
+    },
+    "line_00030": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00031": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00032": {
+      "status": "agree",
+      "stored_answer": "Jan",
+      "validator_answer": "Jan"
+    },
+    "line_00033": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00034": {
+      "status": "agree",
+      "stored_answer": "Jan",
+      "validator_answer": "Jan"
+    },
+    "line_00035": {
+      "status": "agree",
+      "stored_answer": "Feb",
+      "validator_answer": "Feb"
+    },
+    "line_00036": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00037": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00038": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00039": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00040": {
+      "status": "agree",
+      "stored_answer": "Jun",
+      "validator_answer": "Jun"
+    },
+    "line_00041": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00042": {
+      "status": "agree",
+      "stored_answer": "Jun",
+      "validator_answer": "Jun"
+    },
+    "line_00043": {
+      "status": "agree",
+      "stored_answer": "Jun",
+      "validator_answer": "Jun"
+    },
+    "line_00044": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00045": {
+      "status": "agree",
+      "stored_answer": "May",
+      "validator_answer": "May"
+    },
+    "line_00046": {
+      "status": "agree",
+      "stored_answer": "May",
+      "validator_answer": "May"
+    },
+    "line_00047": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00048": {
+      "status": "agree",
+      "stored_answer": "Jan",
+      "validator_answer": "Jan"
+    },
+    "line_00049": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00050": {
+      "status": "agree",
+      "stored_answer": "Oct",
+      "validator_answer": "Oct"
+    },
+    "line_00051": {
+      "status": "agree",
+      "stored_answer": "May",
+      "validator_answer": "May"
+    },
+    "line_00052": {
+      "status": "agree",
+      "stored_answer": "Mar",
+      "validator_answer": "Mar"
+    },
+    "line_00053": {
+      "status": "agree",
+      "stored_answer": "Jan",
+      "validator_answer": "Jan"
+    },
+    "line_00054": {
+      "status": "agree",
+      "stored_answer": "Jul",
+      "validator_answer": "Jul"
+    },
+    "line_00055": {
+      "status": "agree",
+      "stored_answer": "Oct",
+      "validator_answer": "Oct"
+    },
+    "line_00056": {
+      "status": "agree",
+      "stored_answer": "Apr",
+      "validator_answer": "Apr"
+    },
+    "line_00057": {
+      "status": "agree",
+      "stored_answer": "Sep",
+      "validator_answer": "Sep"
+    },
+    "line_00058": {
+      "status": "agree",
+      "stored_answer": "Jul",
+      "validator_answer": "Jul"
+    },
+    "line_00059": {
+      "status": "agree",
+      "stored_answer": "Jan",
+      "validator_answer": "Jan"
+    },
+    "pie_00060": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00061": {
+      "status": "agree",
+      "stored_answer": "Wholesale",
+      "validator_answer": "Wholesale"
+    },
+    "pie_00062": {
+      "status": "agree",
+      "stored_answer": "Retail",
+      "validator_answer": "Retail"
+    },
+    "pie_00063": {
+      "status": "agree",
+      "stored_answer": "Retail",
+      "validator_answer": "Retail"
+    },
+    "pie_00064": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00065": {
+      "status": "agree",
+      "stored_answer": "Wholesale",
+      "validator_answer": "Wholesale"
+    },
+    "pie_00066": {
+      "status": "agree",
+      "stored_answer": "Retail",
+      "validator_answer": "Retail"
+    },
+    "pie_00067": {
+      "status": "agree",
+      "stored_answer": "Retail",
+      "validator_answer": "Retail"
+    },
+    "pie_00068": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00069": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00070": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00071": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00072": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00073": {
+      "reason": "read 3 of 4 channel labels",
+      "status": "unverified"
+    },
+    "pie_00074": {
+      "status": "agree",
+      "stored_answer": "Partners",
+      "validator_answer": "Partners"
+    },
+    "pie_00075": {
+      "reason": "read 3 of 4 channel labels",
+      "status": "unverified"
+    },
+    "pie_00076": {
+      "reason": "read 3 of 4 channel labels",
+      "status": "unverified"
+    },
+    "pie_00077": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00078": {
+      "status": "agree",
+      "stored_answer": "Wholesale",
+      "validator_answer": "Wholesale"
+    },
+    "pie_00079": {
+      "status": "agree",
+      "stored_answer": "Partners",
+      "validator_answer": "Partners"
+    },
+    "pie_00080": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00081": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00082": {
+      "status": "agree",
+      "stored_answer": "Wholesale",
+      "validator_answer": "Wholesale"
+    },
+    "pie_00083": {
+      "status": "agree",
+      "stored_answer": "Partners",
+      "validator_answer": "Partners"
+    },
+    "pie_00084": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00085": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00086": {
+      "status": "agree",
+      "stored_answer": "Partners",
+      "validator_answer": "Partners"
+    },
+    "pie_00087": {
+      "status": "agree",
+      "stored_answer": "Retail",
+      "validator_answer": "Retail"
+    },
+    "pie_00088": {
+      "status": "agree",
+      "stored_answer": "Online",
+      "validator_answer": "Online"
+    },
+    "pie_00089": {
+      "status": "agree",
+      "stored_answer": "Direct",
+      "validator_answer": "Direct"
+    }
+  },
+  "summary": {
+    "channel_pie/largest_slice": {
+      "agree": 27,
+      "unverified": 3
+    },
+    "monthly_line/peak": {
+      "agree": 16
+    },
+    "monthly_line/trough": {
+      "agree": 14
+    },
+    "regional_bar/tallest": {
+      "agree": 14
+    },
+    "regional_bar/value_of": {
+      "agree": 16
+    }
+  },
+  "totals": {
+    "agree": 87,
+    "unverified": 3
+  }
+}

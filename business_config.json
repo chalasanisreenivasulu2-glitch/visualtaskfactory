@@ -1,0 +1,9 @@
+﻿{
+  "seed": 2026,
+  "out_dir": "dataset_business",
+  "tasks": [
+    {"category": "regional_bar",  "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "monthly_line",  "counts": {"easy": 10, "medium": 10, "hard": 10}},
+    {"category": "channel_pie",   "counts": {"easy": 10, "medium": 10, "hard": 10}}
+  ]
+}

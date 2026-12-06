@@ -1,0 +1,77 @@
+{
+  "dataset_seed": 2026,
+  "models": {
+    "anthropic:claude-sonnet-5-5": {
+      "api_errors": 0,
+      "by_category": {
+        "channel_pie": {
+          "accuracy": 1.0,
+          "correct": 30,
+          "total": 30
+        },
+        "monthly_line": {
+          "accuracy": 0.967,
+          "correct": 29,
+          "total": 30
+        },
+        "regional_bar": {
+          "accuracy": 1.0,
+          "correct": 30,
+          "total": 30
+        }
+      },
+      "by_category_subtype": {
+        "channel_pie/largest_slice": {
+          "accuracy": 1.0,
+          "correct": 30,
+          "total": 30
+        },
+        "monthly_line/peak": {
+          "accuracy": 0.938,
+          "correct": 15,
+          "total": 16
+        },
+        "monthly_line/trough": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "regional_bar/tallest": {
+          "accuracy": 1.0,
+          "correct": 14,
+          "total": 14
+        },
+        "regional_bar/value_of": {
+          "accuracy": 1.0,
+          "correct": 16,
+          "total": 16
+        }
+      },
+      "by_difficulty": {
+        "easy": {
+          "accuracy": 1.0,
+          "correct": 30,
+          "total": 30
+        },
+        "hard": {
+          "accuracy": 0.967,
+          "correct": 29,
+          "total": 30
+        },
+        "medium": {
+          "accuracy": 1.0,
+          "correct": 30,
+          "total": 30
+        }
+      },
+      "overall": {
+        "all": {
+          "accuracy": 0.989,
+          "correct": 89,
+          "total": 90
+        }
+      }
+    }
+  },
+  "num_tasks": 90
+}

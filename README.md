@@ -2,11 +2,30 @@
 
 Visual Task Factory generates synthetic visual question-answer tasks whose answers are known by construction, checks those answers with an independent method, and scores vision models against them.
 
+The submission covers **330 tasks across 11 task types** in two sets:
+
+- **Generic benchmark (180 tasks, 6 types):** bar, line, pie, shape count, yes/no presence and left/right spatial. Described in the sections below.
+- **Business dashboard sets (150 tasks, 5 types):** regional bar, monthly line and channel pie charts (90 easy tasks), and harder dense bar and dense line charts with near-tie maxima and two-step questions (60 hard tasks). Described in the Application section at the end.
+
+Every answer is checked against the image by an independent validator. The business sets are the focus of the application; the generic benchmark shows the method.
+
 The main idea: the generator computes each answer from the parameters it used to draw the image. No model produces the ground truth, so a model's score can't be affected by an incorrect answer key without the validator noticing.
 
 Built for the Innodata AI Hackathon 2026 (hack2skill), Track: Visual Task Factory.
 
 ## Results at a glance
+
+**Business dashboard sets (the application):**
+
+| | Claude Opus 5.5 | Claude Sonnet 5.5 | Claude Haiku 5.5 |
+|---|---|---|---|
+| Easy business set (90) | 100% | 100% | 100% |
+| Hard business set, exact (60) | 85.0% | 80.0% | 76.7% |
+| Hard business set, within one chart pixel (60) | 100% | 100% | 96.7% |
+
+Full details, the two-score method and limitations are in the Application section at the end.
+
+**Generic benchmark (180 tasks):**
 
 | | Claude Haiku 5.5 | Claude Haiku 4.5 |
 |---|---|---|
@@ -98,8 +117,19 @@ Earlier runs found and fixed three problems in the validator, recorded here so r
 | `results/` | Claude Haiku 5.5 evaluation: `summary.json`, `results.csv`, `results.jsonl` |
 | `results_haiku45/` | Claude Haiku 4.5 evaluation, same format |
 | `results_selftest/` | Scoring self-test using stored answers. **Not a model result.** It confirms the scorer gives 100% when given the correct answers. |
+| `generate_business.py` | Business charts: regional bar, monthly line, channel pie (easy set) |
+| `generate_business_hard.py` | Harder business charts: dense bar and dense line with near-tie maxima and difference questions |
+| `validate_business.py` | Independent checker for both business sets |
+| `business_config.json`, `business_hard_config.json` | Seeds and task counts for the business sets |
+| `validation_business.json`, `validation_business_hard.json` | Per-task validation results for the business sets |
+| `difference_tolerances.json` | Per-task one-pixel tolerance for hard-set difference questions |
+| `rescore.py` | Rescores saved model replies with the current parser; reports strict and within-pixel scores; makes no API calls |
+| `dataset_business/`, `dataset_business_hard/` | Business images and `tasks.json` |
+| `results_business_*/`, `results_hard_*/` | Business evaluation results for each model |
 
 ## Reproducing the results
+
+For the generic benchmark, follow the steps below. For the business sets, see the commands at the end of the Application section.
 
 Requirements: Python 3.13, Tesseract OCR, and an Anthropic API key for the evaluation step.
 
@@ -129,3 +159,53 @@ The evaluation prints one line per task and a final accuracy line. Results are w
 ## Security note
 
 Do not commit an API key to this repository. The evaluation reads the key from the `ANTHROPIC_API_KEY` environment variable only.
+
+## Application: business chart and dashboard reading
+
+**Who uses this.** Finance, sales and operations teams read revenue, customer and channel charts every week, and increasingly rely on AI assistants or automated reporting tools to extract figures from them. The same skill is needed when a model reads a chart in a report, a slide, or a scanned document.
+
+**Why errors matter.** A misread chart drives decisions. Reading the wrong region as the top performer shifts budget. Misreading a monthly peak can hide a decline. Misreading a difference between two regions can overstate or understate a gap that management acts on. Reading errors are rarely visible to the person who receives the number, because the chart looks correct.
+
+**How the synthetic charts match real dashboards.** The charts use real business vocabulary: region names, sales channels, months, a titled chart, and units ($K, thousands of customers). The hard set adds the difficulties that matter in practice: eight regions on one axis, values that nearly tie, and questions that need two readings combined.
+
+**How reference answers are established.** Each answer is computed from the parameters used to draw the chart, not from a model. The stored answers are then checked by a separate validator that reads only the image, using pixel masks for bar heights and gridlines, and OCR for labels. The validator never reads the stored parameters.
+
+- Easy business set (90 tasks): 87 verified and in agreement, 0 disagreements. Three four-slice pie charts were left unverified because one label could not be read, and they are reported as unverified rather than counted as correct.
+- Hard business set (60 tasks): 60 of 60 verified and in agreement.
+- Planted-error tests: each task type was tested by planting a wrong answer, including a second-highest bar in a near-tie. The validator flagged every planted error.
+
+**Results on the business sets.**
+
+| Model | Easy set (90) | Hard set, strict (60) | Hard set, within one chart pixel (60) |
+|---|---|---|---|
+| Claude Opus 5.5 | 100% | 85.0% (51) | 100% (60) |
+| Claude Sonnet 5.5 | 100% | 80.0% (48) | 100% (60) |
+| Claude Haiku 5.5 | 100% | 76.7% (46) | 96.7% (58) |
+
+The easy set scores were first reported lower because of two scoring errors, both since fixed: full month names such as "March" were rejected, and a reply that began with a sentence was scored by its first number. The scores above are after both fixes.
+
+**Two scores on the hard set.** The strict score counts an answer as correct only if it is the exact integer. The within-one-pixel score counts it as correct if it is within the amount one pixel of chart height represents on that chart (3.3 to 5.6 units). Difference questions combine two bar readings, so exact integers ask for more precision than the image contains. The tolerance uses the same one-pixel rule as the validator.
+
+**What the results show.**
+- Frontier models read business charts reliably. Every error on the hard set was a difference question, and all but two were within one pixel of the stored answer.
+- Near-tie maxima were not a source of error for any model.
+- The two remaining real errors (Claude Haiku 5.5) were misreads of the peak month on near-tie dense line charts.
+- Multi-step arithmetic on near-resolution readings is where the models differ most.
+
+**Limitations.**
+- Three four-slice pie tasks remain unverified on the easy set.
+- The tolerance is set by the chart's resolution, so a different chart size would change it.
+- Each model was run once per set.
+- Only three Claude models were evaluated on the business sets.
+- The difficulty levels in the first (generic) benchmark still track item count rather than measured difficulty. The hard business set was built to fix this, and it does separate the models.
+
+**Reproducing the business results.**
+
+```bash
+python generate_business.py --config business_config.json --out dataset_business
+python generate_business_hard.py --config business_hard_config.json --out dataset_business_hard
+python validate_business.py --dataset dataset_business --out validation_business.json
+python validate_business.py --dataset dataset_business_hard --out validation_business_hard.json
+python eval_tasks.py --dataset dataset_business_hard --models anthropic:claude-opus-5-5 --out results_hard_opus
+python rescore.py --dataset dataset_business_hard --results results_hard_opus --tolerances difference_tolerances.json
+```

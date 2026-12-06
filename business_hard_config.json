@@ -1,0 +1,8 @@
+{
+  "seed": 2026,
+  "out_dir": "dataset_business_hard",
+  "tasks": [
+    {"category": "dense_bar",  "counts": {"hard": 30}},
+    {"category": "dense_line", "counts": {"hard": 30}}
+  ]
+}

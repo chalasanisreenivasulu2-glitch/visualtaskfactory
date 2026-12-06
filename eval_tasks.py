@@ -34,10 +34,28 @@ from pathlib import Path
 
 # ---------- answer parsing and scoring --------------------------------------
 
+FULL_MONTH = {"Jan": "January", "Feb": "February", "Mar": "March", "Apr": "April", "Jun": "June",
+              "Jul": "July", "Aug": "August", "Sep": "September", "Oct": "October",
+              "Nov": "November", "Dec": "December"}
+
+
 def normalize_label(text):
     """Lowercase, drop punctuation, collapse whitespace."""
     text = re.sub(r"[^\w\s]", " ", text.lower())
     return re.sub(r"\s+", " ", text).strip()
+
+
+def parse_number(text):
+    """The answer a reply gives: a bold number if there is one, else the number
+    after 'is', 'about', 'answer', 'total' or '=', else the last number."""
+    bold = re.findall(r"\*\*\s*(-?\d+)\s*\*\*", text)
+    if bold:
+        return bold[0]
+    m = re.search(r"(?:total|answer|difference|is|about|=)\D{0,12}?(-?\d+)", text.lower())
+    if m:
+        return m.group(1)
+    nums = re.findall(r"-?\d+", text)
+    return nums[-1] if nums else None
 
 
 def parse_answer(task, response):
@@ -46,6 +64,13 @@ def parse_answer(task, response):
         return None
     cat, sub = task["category"], task["subtype"]
     text = response.strip()
+    if task.get("label_set"):
+        # Business tasks carry their own label vocabulary.
+        if sub in ("value_of", "difference"):
+            return parse_number(text)
+        hits = [lab for lab in task["label_set"]
+                if re.search(rf"\b(?:{re.escape(lab)}|{re.escape(FULL_MONTH.get(lab, lab))})\b", text, re.I)]
+        return hits[0] if len(hits) == 1 else (hits[0] if hits else None)
     if cat in ("presence", "spatial"):
         m = re.search(r"\b(yes|no)\b", text.lower())
         return m.group(1) if m else None
